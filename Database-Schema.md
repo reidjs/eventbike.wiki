@@ -17,6 +17,8 @@ Events
 | title | string | not null |
 | creator_id | integer | not null, index, foreign key|
 
+creator_id references users
+
 Bookmarks 
 
 | column name | data type | details               |
@@ -26,4 +28,3 @@ Bookmarks
 | event_id | integer | not null, index, foreign key |
 
 
-creator_id references users
