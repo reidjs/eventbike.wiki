@@ -5,3 +5,34 @@ Discuss how you will nest your components. If components will need containers, i
 Map out your React Routes with their respective components and paths.
 
 See the sample for an example of this.
+
+* Root 
+  * App
+    * Navbar 
+    * MainPage 
+    * Footer
+
+* NavBar
+  * Components:
+    * SessionButtonsContainer and SessionButtons 
+      *State: session
+
+Events 
+
+* EventIndexContainer + EventIndex
+  * Route: /#/events/
+  * State: events
+  * Components:
+    * EventIndexItem 
+      * State: events[:id], ui
+
+* EventShowContainer + EventShow
+* Route: /#/events/:eventId
+* State: events, ui
+
+Session 
+
+* SessionFormContainer + SessionForm 
+  * Route: /#/login and /#signup
+  * State: errors.login 
+
