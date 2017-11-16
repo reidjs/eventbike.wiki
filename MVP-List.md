@@ -22,5 +22,6 @@ https://github.com/appacademy/curriculum/blob/master/full-stack-project/proposal
 * Smooth, bug-free navigation. 
 * Event connects to user account
 STRETCH GOALS 
-8. Google Maps integration
-9. Search for events 
+8. Google Maps integration on sidebar
+9. Search for events by title of event. 
+10. Custom tags instead of preset categories
