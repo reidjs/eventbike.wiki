@@ -2,7 +2,7 @@ MVP goes here
 Write a one-sentence summary of the project and a list of the features that would be absolutely necessary for the app to be marketable. Your MVP section must follow the format outlined
 https://github.com/appacademy/curriculum/blob/master/full-stack-project/proposal/mvp-list.md
 
-1. New account creation, login, and guest/demo login
+1. User Auth (New account creation, login, and guest/demo login)
 2. Production README
 3. Hosting on Heroku
 4. Events
