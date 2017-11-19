@@ -6,8 +6,13 @@ Users
 | ------------| --------- | ----------------------|
 | id          | integer   |not null, primary key  |
 | username | string | not null, indexed |
-| email | string | 
 | session_token | string | not null, indexed |
+| password_digest | string | not null, indexed |
+| email | string | only validated on model level (required to register for event) |
+
+user has_many events through bookmarks 
+user has_many created_events through creator_id foreign key on events
+user has_many registered_events through registrations
 
 Events 
 
@@ -17,7 +22,9 @@ Events
 | title | string | not null |
 | creator_id | integer | not null, index, foreign key|
 
-creator_id references users
+creator_id is a more semantic reference to user_id
+event belongs_to creator (user)
+event has_many attendees through registrations
 
 Bookmarks 
 
@@ -25,6 +32,18 @@ Bookmarks
 | ------------| --------- | ----------------------|
 | id | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key | 
-| event_id | integer | not null, index, foreign key |
+| event_id | integer | not null, indexed, foreign key |
+
+Joins the user to the event under the bookmarks association 
+
+Registrations
+
+| column name | data type | details               |
+| ------------| --------- | ----------------------|
+| id | integer | not null, primary key |
+| user_id | integer | not null, indexed, foreign key |
+| event_id | integer | not null, indexed, foreign key |
+
+Joins the user to the event under the registrations association 
 
 
