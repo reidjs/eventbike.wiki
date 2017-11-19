@@ -21,3 +21,7 @@ events
 bookmarks
 * POST /api/bookmarks - bookmark an event 
 * DELETE /api/bookmarks - unbookmark an event 
+
+registrations 
+* POST /api/registrations - register for an event 
+* DELETE /api/bookmarks - unregister for an event 
