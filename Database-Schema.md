@@ -8,11 +8,12 @@ Link to a document outlining the database schema for your app. Build up the sche
 | username | string | not null, indexed |
 | session_token | string | not null, indexed |
 | password_digest | string | not null, indexed |
-| email | string | only validated on model level (required to register for event) |
+| email | string | no DB validations |
 
-user has_many events through bookmarks 
-user has_many created_events through creator_id foreign key on events
-user has_many registered_events through registrations
+* user has_many saved_events through bookmarks 
+* user has_many created_events through creator_id foreign key on events
+* user has_many registered_events through registrations
+* email IS NOT required to make account. Email IS required to register for an event. 
 
 # Events 
 
@@ -22,10 +23,10 @@ user has_many registered_events through registrations
 | title | string | not null |
 | creator_id | integer | not null, index, foreign key|
 
-creator_id is a more semantic reference to user_id
-event belongs_to creator (user)
-event has_many attendees through registrations
-(MAYBE?) event has_many potential_attendees through bookmarks 
+* creator_id is a more semantic reference to user_id
+* event belongs_to creator (user)
+* event has_many attendees through registrations
+* (MAYBE?) event has_many potential_attendees through bookmarks 
 
 # Bookmarks 
 
@@ -35,7 +36,8 @@ event has_many attendees through registrations
 | user_id | integer | not null, indexed, foreign key | 
 | event_id | integer | not null, indexed, foreign key |
 
-Joins the user to the event under the bookmarks association 
+* Joins the user to the event under the bookmarks association 
+* If a user has already registered for the event, they should not be allowed to bookmark the event as well. 
 
 # Registrations
 
@@ -45,5 +47,6 @@ Joins the user to the event under the bookmarks association
 | user_id | integer | not null, indexed, foreign key |
 | event_id | integer | not null, indexed, foreign key |
 
-Joins the user to the event under the registrations association. If a user has already bookmarked the event then it will use a transaction to remove the bookmark entry and add the registration. 
+* Joins the user to the event under the registrations association. 
+* If a user has already bookmarked the event then it will use a transaction to remove the bookmark entry and add the registration. 
 
