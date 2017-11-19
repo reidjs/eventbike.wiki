@@ -6,9 +6,9 @@ Create a basic illustration of your state shape. Think about what information yo
       events: {
         1: {
           id: 1,
-          Title: "Apple Picking",
+          Title: "Apple Picking in Sonoma Ride",
           img_url: "www.fake.com/img1.jpg",
-          users_attending: [1, 2, 3],
+          attendees: [1, 2, 3],
           created_by: [1]
 
         },
@@ -16,14 +16,14 @@ Create a basic illustration of your state shape. Think about what information yo
           id: 2,
           Title: "Biking around the block",
           img_url: "www.fake.com/img2.jpg",
-          users_attending: [1, 2],
+          attendees: [1, 2],
           created_by: [2]
         },
         3: {
           id: 3,
-          Title: "Channeling your inner spirit",
+          Title: "Berkeley Century Ride",
           img_url: "www.fake.com/img3.jpg",
-          users_attending: [1],
+          attendees: [1],
           created_by: [1]
         }
       }
@@ -32,17 +32,23 @@ Create a basic illustration of your state shape. Think about what information yo
       1: {
         id: 1,
         username: "Adam",
-        events_attending: [1, 3]
+        created_events: [1, 2, 3],
+        saved_events: [1, 2, 3],
+        registered_events: [1, 2, 3]
       }
       2: {
         id: 2,
         username: "Bob",
-        events_attending: [2]
+        created_events: []
+        saved_events: [2]
+        registered_events: []
       }
       3: {
         id: 3,
         username: "Charlie",
-        events_attending: []
+        created_events: []
+        saved_events: []
+        registered_events: [1]
       }
     }
     errors: {
@@ -51,8 +57,8 @@ Create a basic illustration of your state shape. Think about what information yo
     }
     session: {
       currentUser: {
-        id: 34,
-        username: "Daniel"
+        id: 3,
+        username: "Charlie"
       }
     }
   }
