@@ -21,6 +21,10 @@ Link to a document outlining the database schema for your app. Build up the sche
 | ------------| --------- | ----------------------|
 | id | integer | not null, primary key |
 | title | string | not null |
+| category | string | not null, default: uncategorized |
+| location | string | not null, default: san francisco |
+| datetime | datetime | optional |
+| body | text | optional |
 | creator_id | integer | not null, index, foreign key|
 
 * creator_id is a more semantic reference to user_id
@@ -50,3 +54,4 @@ Link to a document outlining the database schema for your app. Build up the sche
 * Joins the user to the event under the registrations association. 
 * If a user has already bookmarked the event then it will use a transaction to remove the bookmark entry and add the registration. 
 
+ALL TABLES HAVE TIMESTAMPS
