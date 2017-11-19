@@ -1,6 +1,6 @@
 Link to a document outlining the database schema for your app. Build up the schema by walking through your app's wireframes. Think carefully about what data will be needed for each view and the best way to store that data. Make note of any database-level validations and foreign key relationships.
 
-Users
+# Users
 
 | column name | data type | details               |
 | ------------| --------- | ----------------------|
@@ -14,7 +14,7 @@ user has_many events through bookmarks
 user has_many created_events through creator_id foreign key on events
 user has_many registered_events through registrations
 
-Events 
+# Events 
 
 | column name | data type | details               |
 | ------------| --------- | ----------------------|
@@ -25,8 +25,9 @@ Events
 creator_id is a more semantic reference to user_id
 event belongs_to creator (user)
 event has_many attendees through registrations
+(MAYBE?) event has_many potential_attendees through bookmarks 
 
-Bookmarks 
+# Bookmarks 
 
 | column name | data type | details               |
 | ------------| --------- | ----------------------|
@@ -36,7 +37,7 @@ Bookmarks
 
 Joins the user to the event under the bookmarks association 
 
-Registrations
+# Registrations
 
 | column name | data type | details               |
 | ------------| --------- | ----------------------|
