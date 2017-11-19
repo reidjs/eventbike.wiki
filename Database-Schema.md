@@ -45,6 +45,5 @@ Joins the user to the event under the bookmarks association
 | user_id | integer | not null, indexed, foreign key |
 | event_id | integer | not null, indexed, foreign key |
 
-Joins the user to the event under the registrations association 
-
+Joins the user to the event under the registrations association. If a user has already bookmarked the event then it will use a transaction to remove the bookmark entry and add the registration. 
 
