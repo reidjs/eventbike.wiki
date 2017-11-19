@@ -6,9 +6,10 @@ Link to a document outlining the database schema for your app. Build up the sche
 | ------------| --------- | ----------------------|
 | id          | integer   |not null, primary key  |
 | username | string | not null, indexed |
+| email | string | not null, indexed |
 | session_token | string | not null, indexed |
 | password_digest | string | not null, indexed |
-| email | string | no DB validations |
+
 
 * user has_many saved_events through bookmarks 
 * user has_many created_events through creator_id foreign key on events
