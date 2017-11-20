@@ -1,6 +1,2 @@
-Welcome to the eventbike wiki!
-
-#eventbike proposal
-
-[Eventbike heroku coming soon]
-
+# Eventbike
+Event organization and planning for motorcycle and bicycle enthusiasts. 
