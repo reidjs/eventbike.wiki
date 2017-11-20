@@ -22,6 +22,7 @@ Link to a document outlining the database schema for your app. Build up the sche
 | ------------| --------- | ----------------------|
 | id | integer | not null, primary key |
 | title | string | not null |
+| image_url | string | not null, default: some kind of stock picture |
 | category | string | not null, default: uncategorized |
 | location | string | not null, default: san francisco |
 | datetime | datetime | optional |
