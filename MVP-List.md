@@ -3,25 +3,29 @@ Write a one-sentence summary of the project and a list of the features that woul
 https://github.com/appacademy/curriculum/blob/master/full-stack-project/proposal/mvp-list.md
 # MVP List
 
-1. User Auth (New account creation, login, and guest/demo login)
+1. User Authentication
 2. Production README
 3. Hosting on Heroku
+
 4. Events
-* Adequate styling
+* Adequate styling.
 * Smooth, bug-free navigation. 
-* Seeded with motorcycle and bicycle themed events 
+* Seeded with motorcycle and bicycle themed events. 
+
 5. Registration/Tickets
 * Adequate styling
 * Smooth, bug-free navigation. 
-* Event has many users 
+* Registered events are visible on the user show page when logged in.
+
 6. Categories
-* Adequate styling
+* Adequate styling.
 * Smooth, bug-free navigation. 
-* Events are tagged by category
+* Events can be filtered by category on index (events/).
+
 7. Bookmark events 
 * Adequate styling
 * Smooth, bug-free navigation. 
-* Event connects to user account
+* Saved events are visible on the user show page when logged in.
 
 # STRETCH GOALS 
 
