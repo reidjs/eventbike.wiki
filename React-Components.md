@@ -14,8 +14,9 @@ See the sample for an example of this.
 
 * NavBar
   * Components:
+    * Brand 
     * SessionButtonsContainer and SessionButtons 
-      *State: session
+      * State: session
 
 Events 
 
@@ -25,6 +26,9 @@ Events
   * Components:
     * EventIndexItem 
       * State: events[:id], ui
+    * SideBar
+        * FilterItem 
+
 
 * EventShowContainer + EventShow
 * Route: /#/events/:eventId
