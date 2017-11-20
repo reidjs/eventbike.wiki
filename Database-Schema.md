@@ -1,4 +1,4 @@
-Link to a document outlining the database schema for your app. Build up the schema by walking through your app's wireframes. Think carefully about what data will be needed for each view and the best way to store that data. Make note of any database-level validations and foreign key relationships.
+Note: All tables have timestamps
 
 # Users
 
@@ -55,5 +55,3 @@ Link to a document outlining the database schema for your app. Build up the sche
 
 * Joins the user to the event under the registrations association. 
 * If a user has already bookmarked the event then it will use a transaction to remove the bookmark entry and add the registration. 
-
-ALL TABLES HAVE TIMESTAMPS
