@@ -28,3 +28,10 @@ Link to a page that lists your Rails API endpoints and frontend React Router rou
 * `DELETE /api/bookmarks` - unregister for an event 
 
 # Frontend Routes
+* `/#/` - splash page (root)
+* `/#/events` - events index 
+* `/#/events/new` - new event form 
+* `/#/events/id` - event show 
+* `/#/login` - new session 
+* `/#/signup` - new user 
+* `/#/users/id` - user show 
