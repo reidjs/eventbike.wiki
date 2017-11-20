@@ -31,8 +31,8 @@ Events
 
 
 * EventShowContainer + EventShow
-* Route: /#/events/:eventId
-* State: events, ui
+  * Route: /#/events/:eventId
+  * State: events, ui
 
 Session 
 
