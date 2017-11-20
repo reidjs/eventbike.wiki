@@ -19,10 +19,12 @@ Link to a page that lists your Rails API endpoints and frontend React Router rou
 * `PATCH /api/events/:id` - edit event at specificied id by passing in the updated event object
 * `DELETE /api/events/:id` - remove event at specified id 
 
-bookmarks
+`bookmarks`
 * `POST /api/bookmarks` - bookmark an event 
 * `DELETE /api/bookmarks` - unbookmark an event 
 
-registrations 
+`registrations`
 * `POST /api/registrations` - register for an event 
 * `DELETE /api/bookmarks` - unregister for an event 
+
+# Frontend Routes
