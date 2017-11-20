@@ -10,6 +10,7 @@
 
 # Events show
 
+![events show wireframe](https://github.com/reidjs/eventbike/blob/master/wireframe/event_show_page_wireframe.png)
 ![events show with images](https://github.com/reidjs/eventbike/blob/master/wireframe/events-show-pics.png)
 
 # Events new 
