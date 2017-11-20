@@ -14,7 +14,7 @@ Link to a document outlining the database schema for your app. Build up the sche
 * user has_many saved_events through bookmarks 
 * user has_many created_events through creator_id foreign key on events
 * user has_many registered_events through registrations
-* email IS NOT required to make account. Email IS required to register for an event. 
+* email IS required to make account. 
 
 # Events 
 
