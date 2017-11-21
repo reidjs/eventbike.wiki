@@ -32,7 +32,7 @@ Note: All tables have timestamps
 * creator_id is a more semantic reference to user_id
 * event belongs_to creator (user)
 * event has_many attendees through registrations
-* (MAYBE?) event has_many potential_attendees through bookmarks 
+* event has_many potential_attendees through bookmarks 
 
 # Bookmarks 
 
