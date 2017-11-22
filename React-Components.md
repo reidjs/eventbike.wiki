@@ -21,7 +21,7 @@ See the sample for an example of this.
 Events 
 
 * EventIndexContainer + EventIndex
-  * Route: /#/events/
+  * Route: `/#/events/`
   * State: events
   * Components:
     * EventIndexItem 
@@ -31,12 +31,12 @@ Events
 
 
 * EventShowContainer + EventShow
-  * Route: /#/events/:eventId
+  * Route: `/#/events/:eventId`
   * State: events, ui
 
 Session 
 
 * SessionFormContainer + SessionForm 
-  * Route: /#/login and /#signup
+  * Route: `/#/login` and `/#signup`
   * State: errors.login 
 
